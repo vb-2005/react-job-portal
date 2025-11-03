@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="180" height="40" viewBox="0 0 180 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="4" width="32" height="32" rx="8" fill="#0EA5E9"/>
+  <path d="M14 14h8v2h-6v3h5v2h-5v5h-2v-12z" fill="white"/>
+  <text x="44" y="27" font-family="Poppins, sans-serif" font-size="20" font-weight="800" fill="#111827" letter-spacing="0.5">JobFinder+</text>
+</svg>
